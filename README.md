@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0073-set-matrix-zeroes) |
@@ -905,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0090-subsets-ii) |
@@ -922,4 +924,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0912-sort-an-array) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/chandrakiran18/LeetCodeSolutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
